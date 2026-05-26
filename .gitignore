@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.ccx
+*.local.json
+.DS_Store
+*.log
+.env
+.trae/
